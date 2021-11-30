@@ -1,4 +1,4 @@
-# Reproducing simulated results
+# Reproducing results and plots
 
 ## Figure 2a and supplementary figures S2, S3, S4 and S5
 
