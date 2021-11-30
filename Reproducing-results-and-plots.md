@@ -3,7 +3,12 @@
 ## Figure 2a and supplementary figures S2, S3, S4 and S5
 
 ### Data generation and inference
-On a computing cluster, submit `job_1_2_3.sh` to the queue, e.g. `sbatch job_1_2_3.sh`
+On a computing cluster, first change the target destination names for `articleplot_2.m` to whatever appropriate. 
+If going with the default structure, make sure there are 3 folders in the save destination named 1, 2, and 3 for results from cases with 1, 2, and 3 populations. 
+Within all of those folders there must be folders named case1, case2, and case3. 
+This is just to structure the outputted plots because there will be several plots in each folder, and can be done faster with `prepare_savedir.sh`. 
+
+Then submit `job_1_2_3.sh` to the queue, e.g. `sbatch job_1_2_3.sh`. 
 This calls `run_1_2_3_cluster.m` that calls `articleplot_2.m` for different cases. 
 For each case, `articleplot_2.m` performs inference for models with `1,2,...,max_no_populations` subpopulations, then saves the inferred parameters and loglikelihood values. 
 This also saves plots of the inferred cell lines and loglikelihood values. 
