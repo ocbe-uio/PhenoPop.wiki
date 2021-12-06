@@ -39,6 +39,6 @@ In the simulated data, the negative loglikelihood must decrease by 18 or more fo
 
 **To reproduce data and inference results**, 
 
-Auxiliary functions:
+## Auxiliary functions:
 Moodboard where color palette is defined: `moodboard.py`
 Legends for figures: `make_MMlegend.py`, `make_simlegend.py`
