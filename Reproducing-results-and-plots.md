@@ -23,7 +23,7 @@ This calls `run_test123_cluster.m` that calls `articleplot_2.m` for different ca
 For each case, `articleplot_2.m` performs inference for models with `1,2,...,max_no_populations` subpopulations, then saves the inferred parameters and loglikelihood values. 
 This also saves plots of the inferred cell lines and loglikelihood values. The negative loglikelihood must decrease by 18 or more for a population to be counted. 
 
-## Limitations: Close GR50 values
+### Limitations: Close GR50 values
 Same as above, with: 
 `job_limitations.sh`
 `run_limitations.m`
