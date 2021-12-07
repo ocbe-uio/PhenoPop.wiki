@@ -15,9 +15,6 @@ For each case, `articleplot_2.m` performs inference for models with `1,2,...,max
 Plots of the inferred cell lines and loglikelihood values are also saved, where the mixtures and GR50 values can be read off, and model selection can be performed: The negative loglikelihood must decrease by 18 or more for a population to count as "detected".
 
 ### Limitations: Small population sizes
-The results used in the article have been read off the plots from the data generation and inserted manually into `article_pie_plots_test_cases.py`. 
-The actual figurework happens in `make_pie_plot.py`. 
-
 To perform data generation and inference, submit `job_test123_cluster.sh` to the queue, e.g. `sbatch job_test123_cluster.sh`. 
 This calls `run_test123_cluster.m` that calls `articleplot_2.m` for different cases. 
 For each case, `articleplot_2.m` performs inference for models with `1,2,...,max_no_populations` subpopulations, then saves the inferred parameters and loglikelihood values. 
