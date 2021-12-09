@@ -11,18 +11,19 @@ This structure has 3 folders in the save destination named 1, 2, and 3 for resul
 
 Then to perform data generation and inference, submit `job_1_2_3.sh` to the queue, e.g. `sbatch job_1_2_3.sh`. 
 This calls `run_1_2_3_cluster.m` that calls `articleplot_2.m` for a set of cases. 
+If not on a cluster, `run_1_2_3.m`can be called, but takes longer to run.
 For each case, `articleplot_2.m` performs inference for models with `1,2,...,max_no_populations` subpopulations, then saves the inferred parameters and loglikelihood values. 
 Plots of the inferred cell lines and loglikelihood values are also saved, where the mixtures and GR50 values can be read off, and model selection can be performed: The negative loglikelihood must decrease by 18 or more for a population to count as "detected".
 
 ### Limitations: Small population sizes
-To perform data generation and inference, submit `job_test123_cluster.sh` to the queue, e.g. `sbatch job_test123_cluster.sh`. 
-This calls `run_test123_cluster.m` that calls `articleplot_2.m` for different cases. 
-For each case, `articleplot_2.m` performs inference for models with `1,2,...,max_no_populations` subpopulations, then saves the inferred parameters and loglikelihood values. 
+To perform data generation and inference, submit `job_limitations_close_GR50s.sh` to the queue, e.g. `sbatch job_limitations_close_GR50s.sh`. 
+This calls `run_limitations_close_GR50s.m` that calls `articleplot_2.m` for different cases. 
 This also saves plots of the inferred cell lines and loglikelihood values. 
 
 ### Limitations: Close GR50 values
-To perform data generation and inference, submit `job_limitations.sh` to the queue, e.g. `sbatch job_limitations.sh`. 
-This calls `run_limitations.m` that calls `articleplot_2_limitations.m` for different cases. 
+To perform data generation and inference, submit `job_limitations_small_populations.sh` to the queue, e.g. `sbatch job_limitations_small_populations.sh`. 
+This calls `run_limitations_small_populations.m` that calls `articleplot_2_limitations.m` for different cases. 
+This also saves plots of the inferred cell lines and loglikelihood values. 
 
 ## Corresponding Elbow plots 
 Run `plot_elbows.py`. 
