@@ -3,7 +3,7 @@
 ## Figure 2a and supplementary figures S2, S3, S4 and S5
 **To reproduce figures**, run `article_pie_plots.py`. 
 The results have been read off the plots from the data generation and inserted manually into the script. 
-The actual figurework happens in `make_pie_plot.py`, `make_pie_plot_limitations_small_populations.py` and `make_pie_plot_limitations_close_GR50s.py`. 
+The actual figurework happens in `make_pie_plot.py`, `make_pie_plot_noise500.py`, `make_pie_plot_limitations_small_populations.py` and `make_pie_plot_limitations_close_GR50s.py`. 
 
 **To reproduce data and inference results**, first change the target destination for any "save" statement in `articleplot_2.m` to some place appropriate. 
 The folder system required can be made by `prepare_savedir.sh`. 
@@ -28,7 +28,15 @@ This also saves plots of the inferred cell lines and loglikelihood values.
 ## Corresponding Elbow plots 
 Run `plot_elbows.py`. 
 In the simulated data, the negative loglikelihood must decrease by 18 or more for a population to be counted. 
-The actual 
+The loglikelihood values are stored in `.mat` files and can be opened in Matlab, e.g.: 
+`load('./article/CLUSTERPLOTS/3/case2/negative_loglikelihood_values-Noise-50-mix-0.5-0.47-num_optim-1000.mat')`
+
+## Increasing Nc, Nt or R
+Bash scripts: `incnc.sh`, `incnt.sh`, `incr.sh`
+Calls matlab scripts: `incnc.m`, `incnt.m`, `incr.m`
+
+## Compute negative loglikelihood for real data, fitting 1,2,3,4,5 populations
+`loglikelihood_real_data.m`
 
 # Figure 2b: Multiple myeloma results
 **To reproduce figures**, run `article_pie_real_MM.py`. 
