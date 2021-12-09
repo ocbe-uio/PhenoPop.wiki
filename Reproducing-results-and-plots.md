@@ -18,18 +18,16 @@ Plots of the inferred cell lines and loglikelihood values are also saved, where 
 To perform data generation and inference, submit `job_test123_cluster.sh` to the queue, e.g. `sbatch job_test123_cluster.sh`. 
 This calls `run_test123_cluster.m` that calls `articleplot_2.m` for different cases. 
 For each case, `articleplot_2.m` performs inference for models with `1,2,...,max_no_populations` subpopulations, then saves the inferred parameters and loglikelihood values. 
-This also saves plots of the inferred cell lines and loglikelihood values. The negative loglikelihood must decrease by 18 or more for a population to be counted. 
+This also saves plots of the inferred cell lines and loglikelihood values. 
 
 ### Limitations: Close GR50 values
-Same as above, with: 
-`job_limitations.sh`
-`run_limitations.m`
-`articleplot_2_limitations.m`
-Plotting as part of `article_pie_plots.py`
+To perform data generation and inference, submit `job_limitations.sh` to the queue, e.g. `sbatch job_limitations.sh`. 
+This calls `run_limitations.m` that calls `articleplot_2_limitations.m` for different cases. 
 
 ## Corresponding Elbow plots 
 Run `plot_elbows.py`. 
 In the simulated data, the negative loglikelihood must decrease by 18 or more for a population to be counted. 
+The actual 
 
 # Figure 2b: Multiple myeloma results
 **To reproduce figures**, run `article_pie_real_MM.py`. 
