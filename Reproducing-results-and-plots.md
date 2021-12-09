@@ -3,7 +3,7 @@
 ## Figure 2a and supplementary figures S2, S3, S4 and S5
 **To reproduce figures**, run `article_pie_plots.py`. 
 The results have been read off the plots from the data generation and inserted manually into the script. 
-The actual figurework happens in `make_pie_plot.py`. 
+The actual figurework happens in `make_pie_plot.py`, `make_pie_plot_limitations_small_populations.py` and `make_pie_plot_limitations_close_GR50s.py`. 
 
 **To reproduce data and inference results**, first change the target destination for any "save" statement in `articleplot_2.m` to some place appropriate. 
 The folder system required can be made by `prepare_savedir.sh`. 
