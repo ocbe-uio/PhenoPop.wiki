@@ -41,6 +41,10 @@ Calls matlab scripts: `incnc.m`, `incnt.m`, `incr.m`
 # Figure 2b: Multiple myeloma results
 **To reproduce figures**, run `article_pie_real_MM.py`. 
 
+# Figure 4: Proof-of-concept modeling of Multiple Myeloma disease dynamics under Veneto-
+clax treatment for three patients using DECIPHER deconvolution results.
+**To reproduce the figure**, run `simulations_mixtures_venetoclax.m`. 
+
 **To reproduce data and inference results**, 
 
 ## Auxiliary functions:
