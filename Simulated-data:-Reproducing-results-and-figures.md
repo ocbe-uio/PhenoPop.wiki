@@ -38,14 +38,6 @@ Calls matlab scripts: `incnc.m`, `incnt.m`, `incr.m`
 ## Compute negative loglikelihood for real data, fitting 1,2,3,4,5 populations
 `loglikelihood_real_data.m`
 
-## Figure 2b: Multiple myeloma results
-**To reproduce figures**, run `article_pie_real_MM.py`. 
-
-**To reproduce data and inference results**, 
-
 ## Auxiliary functions:
 Moodboard where color palette is defined: `moodboard.py`
 Legends for figures: `make_MMlegend.py`, `make_simlegend.py`
-
-## Figure 4: Proof-of-concept modeling of Multiple Myeloma disease dynamics under Venetoclax treatment for three patients using DECIPHER deconvolution results.
-**To reproduce the figure**, run `simulations_mixtures_venetoclax.m`. 
