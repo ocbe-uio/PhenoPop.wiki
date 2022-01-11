@@ -1,4 +1,4 @@
-# Reproducing results and plots
+# Simulated data
 
 ## Figure 2a and supplementary figures S2, S3, S4 and S5
 **To reproduce figures**, run `article_pie_plots.py`. 
