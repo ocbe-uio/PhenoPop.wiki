@@ -35,9 +35,6 @@ The loglikelihood values are stored in `.mat` files and can be opened in Matlab,
 Bash scripts: `incnc.sh`, `incnt.sh`, `incr.sh`
 Calls matlab scripts: `incnc.m`, `incnt.m`, `incr.m`
 
-## Compute negative loglikelihood for real data, fitting 1,2,3,4,5 populations
-`loglikelihood_real_data.m`
-
 ## Auxiliary functions:
 Moodboard where color palette is defined: `moodboard.py`
 Legends for figures: `make_MMlegend.py`, `make_simlegend.py`
