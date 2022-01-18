@@ -1,6 +1,6 @@
 # Multiple myeloma patient data
 
-## Figure 2b: Multiple myeloma results
+## Figure 3b-g: Multiple myeloma results
 **To simply reproduce figure**, run `article_pie_real_MM.py`. 
 
 **To reproduce data and inference results**, run `loglikelihood_real_data.m`. 
