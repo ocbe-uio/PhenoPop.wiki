@@ -1,6 +1,7 @@
 # NSCLC cell data
 ## Figure 2b: NSCLC cell results
 **To simply reproduce figure**, run `article_pie_plots.py`. 
+
 **To reproduce data and inference results**, do `load('./data/NSCLC-data/TREATS.mat')` then run `plotNLL.m` with the desired dataset, e.g. `plotNLL(TREAT_E_827)`. This fits models with 1,2,3,4,5,6 populations and computes negative loglikelihood values for each model. 
 
 TREAT_E_827 (sensitive) and TREAT_E_1975 (resistant) are the monoclonal data.
