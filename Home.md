@@ -1,1 +1,1 @@
-Welcome to the DECIPHER wiki!
+Welcome to the PhenoPop wiki!
